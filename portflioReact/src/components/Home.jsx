@@ -15,7 +15,7 @@ const Home = ()=>{
                     <a href="#Footer">Contact Me</a>
                 </button>
                 <button className="m-3 mt-5 md:md-10 text-white py-2 px-3 text-sm md:text-lg md:py-2 md:px-4 hover:opacity-85 duraton-300 hover:scale-105 font-bold rounded-3xl bg-[#470260]">
-                    <a href="../assets/Kumkum_resume.pdf">Download Resume</a>
+                    <a href="../assets/Kumkum_resume.pdf" download >Download Resume</a>
                 </button>
             </div>
                 <div>
